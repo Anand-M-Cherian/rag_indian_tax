@@ -1,0 +1,8 @@
+langchain==0.3.25
+langchain-community==0.3.24
+langchain-openai==0.3.19
+faiss-cpu>=1.9.0
+streamlit==1.45.1
+openai==1.82.0
+tiktoken==0.9.0
+python-dotenv==1.1.0
